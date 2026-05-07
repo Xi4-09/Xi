@@ -433,12 +433,5 @@ Xi Coin is provided as-is for educational and experimental purposes. While secur
 - [SHA-3 Standard](https://nvlpubs.nist.gov/nistpubs/FIPS/NIST.FIPS.202.pdf)
 - [AES Standard](https://nvlpubs.nist.gov/nistpubs/FIPS/NIST.FIPS.197.pdf)
 
-## Contact
-
-- **Email**: dev@xicoin.net
-- **GitHub**: https://github.com/xi-coin/xi-coin
-- **Website**: https://xicoin.net
-
----
 
 **Xi Coin: Securing the Future of Decentralized Finance Against Quantum Threats**
